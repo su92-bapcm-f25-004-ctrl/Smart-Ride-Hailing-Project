@@ -1,9 +1,4 @@
-#include <iostream>
-#include <string>
-#include <limits>
-#include <cstddef>
 
-using namespace std;
 void clearInputStream() {
     cin.clear();
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
