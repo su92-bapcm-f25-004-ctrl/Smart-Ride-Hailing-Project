@@ -3,7 +3,7 @@
 #include <string>
 #include <cstddef>
 
-using namespace st;
+using namespace std;
 class Vehicle {
 protected:
     string vehicleType;
