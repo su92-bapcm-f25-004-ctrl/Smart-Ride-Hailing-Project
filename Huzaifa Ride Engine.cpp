@@ -1,5 +1,5 @@
 
- RideEngine {
+ class RideEngine {
 private:
     int totalRidesProcessed;
     double totalFareCollected;
